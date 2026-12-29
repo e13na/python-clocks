@@ -9,4 +9,4 @@ School NSI project (2025): seven-segment displays and clocks in Python (tkinter)
 - Fibonacci clock
 - Bonus: Turing clock and modulo 12 clock
 
-Run with `python3 horloge_binaire.py` (or any other file).
+Run with `cd src` then `python3 horloge_binaire.py` (or any other file).
